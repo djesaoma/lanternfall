@@ -1,0 +1,7 @@
+[
+  {"name":"1-cover.jpg","query":"?shot=play&seed=1"},
+  {"name":"2-boss.jpg","query":"?shot=boss&seed=1"},
+  {"name":"3-death.jpg","query":"?shot=death&seed=1"},
+  {"name":"4-gameover.jpg","query":"?shot=end&seed=1"}
+]
+
