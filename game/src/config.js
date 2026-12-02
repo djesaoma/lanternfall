@@ -1,0 +1,10 @@
+export const FIELD = Object.freeze({ width:1280, height:800, top:548, bottom:704 });
+export const STEP = 1/60;
+export const COLORS = { sky:'#0d0b26', canal:'#0f3b45', amber:'#ffb347', cream:'#fff0cc', pink:'#ff3d7f', coral:'#ff7a59', mint:'#6df2c1', ink:'#08091b', blue:'#7979bd' };
+export const ENEMY_TYPES = ['drifter','diver','splitter','shielded','swarm-mite','ember-spitter'];
+export const PICKUP_TYPES = ['spread','oil','shield','flare','life','magnet'];
+export const WAVE_NAMES = ['First Light','Paper Wings','Canal Waltz','The Moth Queen','Cinder Rain','Split the Night','Lantern Storm','Royal Procession','Neon Undertow','Ash Cathedral','Last Watch','The Wick Serpent','Midnight Bloom','Glasswater Rush','A Thousand Sparks','Crown of Cinders'];
+export const clamp = (v,a,b) => Math.max(a,Math.min(b,v));
+export const distance = (a,b) => Math.hypot(a.x-b.x,a.y-b.y);
+export const number = n => Math.round(n).toLocaleString('en-US');
+export const SIMULATION_VERSION = 'lanternfall-fixed-step-v1';
